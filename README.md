@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**gabrima98/gabrima98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# GABRIMA98
 
-Here are some ideas to get you started:
+> Building software. Leveling up. One commit at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎮 Player Profile
+
+Hi, I'm Gabriel Martins!
+
+Full Stack Developer from Brazil, passionate about
+software engineering, technology and games.
+
+## ⚔️ Skill Inventory
+
+- Frontend: JavaScript, TypeScript, Angular, React
+- Backend: PHP, Node.js, REST APIs
+- Database: MySQL, Oracle SQL
+- Tools: Git, GitHub
+
+## 📜 Quest Log
+
+Currently building my personal developer portfolio
+and exploring new technologies.
+
+---
+
+**Developer Journey — Loading...**
