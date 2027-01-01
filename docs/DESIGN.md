@@ -73,10 +73,27 @@ All future character assets must preserve the
 appearance, proportions and visual identity
 of the approved player avatar.
 
+
+### Outfit & Fashion
+
+The character's outfit is inspired by trap music
+and contemporary streetwear fashion.
+
+- Oversized black hoodie.
+- Light lavender-gray baggy cargo pants.
+- Japanese-inspired oni and dragon graphics.
+- Purple decorative accents.
+- Black, white and purple high-top sneakers.
+- Relaxed and confident posture.
+
+### Full Body Reference
+
+`assets/avatars/player-full-body.png`
+
 ### Required Variations
 
 - [x] Portrait.
-- [ ] Full body.
+- [x] Full body.
 - [ ] Coding mode.
 
 ## 6. Main Banner
