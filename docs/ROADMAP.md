@@ -22,8 +22,9 @@ Target: v0.1.0
 - [x] Push feature branch
 - [x] Document design system
 - [x] Document project roadmap
-- [ ] Open Pull Request
-- [ ] Merge into main
+- [x] Open Pull Request
+- [x] Merge into main
+
 
 ---
 
