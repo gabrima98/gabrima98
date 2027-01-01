@@ -56,17 +56,28 @@ The avatar represents Gabriel Martins.
 
 ### Visual Characteristics
 
-- Long, wavy brown hair.
-- Dark sunglasses.
+- Short-to-medium wavy dark brown hair.
+- Shorter sides and textured, voluminous top.
+- Beard and mustache.
+- Dark sunglasses with purple reflections.
 - Black hoodie.
-- Retro RPG character proportions.
+- Purple neon rim lighting.
+- Confident and relaxed expression.
 - Consistent 16-bit pixel art style.
+
+### Official Reference
+
+`assets/avatars/player-avatar.png`
+
+All future character assets must preserve the
+appearance, proportions and visual identity
+of the approved player avatar.
 
 ### Required Variations
 
-- Portrait.
-- Full body.
-- Coding mode.
+- [x] Portrait.
+- [ ] Full body.
+- [ ] Coding mode.
 
 ## 6. Main Banner
 
@@ -142,7 +153,7 @@ or through GitHub Actions.
 - [x] Theme defined
 - [x] Color palette defined
 - [x] Visual concept approved
-- [ ] Official avatar created
+- [x] Official avatar created
 - [ ] Main banner created
 - [ ] Section assets created
 - [ ] Mascot defined

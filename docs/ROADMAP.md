@@ -32,7 +32,7 @@ Target: v0.1.0
 
 Target: v0.2.0
 
-- [ ] Create official player portrait
+- [x] Create official player portrait
 - [ ] Create full body avatar
 - [ ] Create coding mode avatar
 - [ ] Create main banner
