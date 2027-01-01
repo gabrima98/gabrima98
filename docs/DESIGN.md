@@ -1,0 +1,149 @@
+
+# GABRIMA98 — Design System
+
+## 1. Overview
+
+- Project: GABRIMA98
+- Concept: Developer Journey
+- Theme: Pixel Developer + RPG
+- Language: English
+- Art Style: 16-bit Pixel Art
+- Animation Level: Moderate
+- Personality: Creative, professional and gamer
+
+### Tagline
+
+Building software. Leveling up. One commit at a time.
+
+## 2. Design Principles
+
+- Maintain a consistent pixel art identity.
+- Balance creativity and professionalism.
+- Prioritize readability and accessibility.
+- Use subtle animations.
+- Display real GitHub statistics and achievements.
+- Support GitHub light and dark themes.
+- Avoid unnecessary visual clutter.
+
+## 3. Color Palette
+
+| Token | Color | Usage |
+| --- | --- | --- |
+| Background | #0D1117 | Main background |
+| Surface | #161B22 | Cards and panels |
+| Primary | #8B5CF6 | Borders and highlights |
+| Secondary | #C4B5FD | Titles and accents |
+| Accent | #4ADE80 | Status and progress |
+| Text | #E6EDF3 | Primary text |
+| Muted | #8B949E | Secondary text |
+| Gold | #FACC15 | Achievements |
+
+## 4. Typography
+
+| Font | Usage |
+| --- | --- |
+| Press Start 2P | Pixel art titles |
+| Pixelify Sans | Section headings |
+| JetBrains Mono | Technical information |
+
+Custom fonts must be embedded or rendered into visual
+assets because GitHub README files do not support
+custom CSS.
+
+## 5. Player Avatar
+
+The avatar represents Gabriel Martins.
+
+### Visual Characteristics
+
+- Long, wavy brown hair.
+- Dark sunglasses.
+- Black hoodie.
+- Retro RPG character proportions.
+- Consistent 16-bit pixel art style.
+
+### Required Variations
+
+- Portrait.
+- Full body.
+- Coding mode.
+
+## 6. Main Banner
+
+A cozy developer workspace featuring:
+
+- Personalized player avatar.
+- Multiple computer monitors.
+- Nighttime environment.
+- Purple and blue ambient lighting.
+- Retro gaming references.
+- Rainy city background.
+- Pixel art decorative elements.
+
+Mascot and anime references will be defined separately.
+
+## 7. Profile Sections
+
+1. Welcome Screen
+2. Player Profile
+3. Skill Inventory
+4. Career Journey
+5. Active Quests
+6. Completed Quests
+7. Achievements
+8. Activity Log
+9. Connect With Me
+
+## 8. Asset Guidelines
+
+| Asset | Format | Recommended Size |
+| --- | --- | --- |
+| Main banner | PNG | 1200 x 400 |
+| Player portrait | PNG | 256 x 256 |
+| Full body avatar | PNG | 256 x 512 |
+| Section headers | SVG / PNG | 1200 x 80 |
+| Skill icons | SVG / PNG | 64 x 64 |
+| Achievement icons | SVG / PNG | 64 x 64 |
+| Animated assets | GIF / SVG | Variable |
+
+### Naming Convention
+
+Use lowercase kebab-case for all assets.
+
+Examples:
+
+- main-banner.png
+- player-avatar.png
+- player-full-body.png
+- skill-inventory.svg
+- quest-log.svg
+- contribution-snake.svg
+
+## 9. Animation Guidelines
+
+- Prefer seamless loops.
+- Avoid flashing effects.
+- Keep animations lightweight.
+- Preserve readability.
+- Provide static alternatives when possible.
+
+## 10. Technical Constraints
+
+The GitHub Profile README supports Markdown and
+a restricted subset of HTML.
+
+Custom JavaScript and CSS are not supported.
+
+Dynamic content must be generated externally
+or through GitHub Actions.
+
+## 11. Design Status
+
+- [x] Theme defined
+- [x] Color palette defined
+- [x] Visual concept approved
+- [ ] Official avatar created
+- [ ] Main banner created
+- [ ] Section assets created
+- [ ] Mascot defined
+- [ ] Final visual validation
