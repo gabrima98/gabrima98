@@ -51,8 +51,6 @@ Target: v0.3.0
 - [x] Implement Skill Inventory
 - [x] Implement Career Journey
 - [x] Implement Education Journey
-- [ ] Implement Active Quests
-- [ ] Implement Completed Quests
 - [ ] Implement Achievements
 - [ ] Implement Connect With Me
 
@@ -95,3 +93,7 @@ Target: v1.0.0
 - Additional pixel art animations.
 - Personal portfolio website.
 - Define mascot
+- Implement Active Quests when personal projects
+  are ready for public disclosure.
+- Implement Completed Quests after publishing
+  completed projects.
