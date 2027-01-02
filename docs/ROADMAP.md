@@ -46,8 +46,8 @@ Target: v0.2.0
 
 Target: v0.3.0
 
-- [ ] Implement Welcome Screen
-- [ ] Implement Player Profile
+- [x] Implement Welcome Screen
+- [x] Implement Player Profile
 - [ ] Implement Skill Inventory
 - [ ] Implement Career Journey
 - [ ] Implement Active Quests
