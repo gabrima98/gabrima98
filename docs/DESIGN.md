@@ -90,11 +90,29 @@ and contemporary streetwear fashion.
 
 `assets/avatars/player-full-body.png`
 
+
+### Coding Mode
+
+- Preserve the official player appearance.
+- Plain oversized black hoodie without graphics.
+- Black and purple gaming headset without logos.
+- Black and purple gaming chair without logos.
+- Purple RGB mechanical keyboard.
+- Three-quarter side perspective.
+- Consistent 16-bit pixel art style.
+- Transparent background.
+
+### Coding Mode Reference
+
+`assets/avatars/player-coding.png`
+
+### Required Variations
+
 ### Required Variations
 
 - [x] Portrait.
 - [x] Full body.
-- [ ] Coding mode.
+- [x] Coding mode.
 
 ## 6. Main Banner
 
