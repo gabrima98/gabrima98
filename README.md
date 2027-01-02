@@ -320,7 +320,7 @@ architecture and continuous learning.
     and opportunities.
   </p>
 
-  <a href="https://www.linkedin.com/in/SEU-USUARIO/">
+  <a href="https://www.linkedin.com/in/gabrima98/">
     <img src="https://img.shields.io/badge/LinkedIn-271A3D?style=for-the-badge&logo=linkedin&logoColor=white"
          alt="LinkedIn" />
   </a>
@@ -328,7 +328,7 @@ architecture and continuous learning.
     <img src="https://img.shields.io/badge/GitHub-271A3D?style=for-the-badge&logo=github&logoColor=white"
          alt="GitHub" />
   </a>
-  <a href="mailto:SEU-EMAIL">
+  <a href="mailto:gabriel.martins08@hotmail.com.br">
     <img src="https://img.shields.io/badge/Email-271A3D?style=for-the-badge&logo=gmail&logoColor=white"
          alt="Email" />
   </a>
