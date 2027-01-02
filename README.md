@@ -235,17 +235,36 @@ architecture and continuous learning.
   </tr>
 </table>
 
+
+<br>
+
+<img
+  src="./assets/sections/education-journey.svg"
+  alt="Education Journey"
+  width="100%"
+/>
+
 <table>
   <tr>
     <td width="80" align="center">
-      <img src="./assets/icons/education.svg" width="64" alt="Education" />
+      <img
+        src="./assets/icons/education.svg"
+        alt="Education"
+        width="64"
+      />
     </td>
     <td>
+      <sub>UNDERGRADUATE DEGREE</sub>
+      <br>
       <strong>Systems Analysis and Development</strong>
       <br>
-      <sub>UniCesumar</sub>
+      UniCesumar
       <br><br>
-      <img src="https://img.shields.io/badge/Status-Graduated-166534?style=flat-square" alt="Graduated" />
+      <img
+        src="https://img.shields.io/badge/Status-Graduated-166534?style=flat-square"
+        alt="Graduated"
+      />
     </td>
   </tr>
 </table>
+

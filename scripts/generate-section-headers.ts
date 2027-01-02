@@ -1,5 +1,5 @@
 // GABRIMA98 — Developer Journey
-// Generates eight self-contained SVG assets. No dependencies or external fonts.
+// Generates nine self-contained SVG assets. No dependencies or external fonts.
 // Tested with Node.js 24. Run: node scripts/generate-section-headers.ts
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -18,13 +18,14 @@ const COLORS = {
 } as const;
 
 type Point = readonly [number, number];
-type IconName = "portrait" | "swords" | "map" | "scroll" | "completed" | "trophy" | "calendar" | "chain";
+type IconName = "portrait" | "swords" | "map" | "scroll" | "completed" | "trophy" | "calendar" | "chain" | "education";
 type Section = { slug: string; title: string; icon: IconName };
 
 const SECTIONS: readonly Section[] = [
   { slug: "player-profile", title: "PLAYER PROFILE", icon: "portrait" },
   { slug: "skill-inventory", title: "SKILL INVENTORY", icon: "swords" },
   { slug: "career-journey", title: "CAREER JOURNEY", icon: "map" },
+  { slug: "education-journey", title: "EDUCATION JOURNEY", icon: "education" },
   { slug: "active-quests", title: "ACTIVE QUESTS", icon: "scroll" },
   { slug: "completed-quests", title: "COMPLETED QUESTS", icon: "completed" },
   { slug: "achievements", title: "ACHIEVEMENTS", icon: "trophy" },
@@ -229,9 +230,144 @@ function renderPortrait(): string {
   return '<g transform="scale(0.5714285714285714)">' + paths.join("") + '</g>';
 }
 
+// The approved Education icon, without its square frame.
+const EDUCATION_PALETTE: Readonly<Record<string, string>> = {
+      "1": "#4E2454",
+      "2": "#B44ADF",
+      "3": "#480973",
+      "4": "#7D4F84",
+      "5": "#D062F1",
+      "6": "#8717D2",
+      "7": "#7C12C7",
+      "8": "#AE2FED",
+      "9": "#9D27DE",
+      "A": "#E795F5",
+      "B": "#9823DC",
+      "C": "#390267",
+      "D": "#9C24E7",
+      "E": "#69189B",
+      "F": "#310451",
+      "G": "#BE95A2",
+      "H": "#8816D8",
+      "I": "#6E0FB1",
+      "J": "#3B2443",
+      "K": "#6A524D",
+      "L": "#D9A473",
+      "M": "#D3A320",
+      "N": "#FACE0F",
+      "O": "#F4D727",
+      "P": "#F1B206",
+      "Q": "#D28F07",
+      "R": "#96581C",
+      "S": "#54068E",
+      "T": "#C73AFA",
+      "U": "#E89502",
+      "V": "#56301D",
+      "W": "#CB7503",
+      "X": "#903CB4",
+      "Y": "#6D4B12",
+      "Z": "#B6890D",
+      "a": "#B26E08",
+      "b": "#A57355",
+      "c": "#3D0172",
+      "d": "#331C1D",
+      "e": "#160028",
+      "f": "#1B0033",
+      "g": "#0F0117",
+      "h": "#F4E15C",
+      "i": "#FCE5B6",
+      "j": "#DAC4A3",
+      "k": "#FCECCC",
+      "l": "#F8DCAA",
+      "m": "#B68A69",
+      "n": "#FCF3DB",
+      "o": "#760CCA",
+      "p": "#E1B889",
+      "q": "#CF966A",
+      "r": "#F6CB93",
+      "s": "#270C33",
+      "t": "#E9D8C2",
+    };
+const EDUCATION_ROWS: readonly string[] = [
+      "....................................................",
+      "...........................111......................",
+      ".........................1122233....................",
+      "......................114556768933..................",
+      "....................11A55B777776883C................",
+      "..................1455577777777777D8EFF.............",
+      "...............11GAA6667776777777777BDBFF...........",
+      ".............11AAAH666666I3333777777776DBFF.........",
+      "..........JJ4AA2HHH66666IKLLM1CI777777776DDFF.......",
+      "........JJAAAHHHHHHH666EKNOONP1CE7777777777DDF......",
+      ".......JAA5HHHHHHHHH666EKPNNNQMR33S7777777777DD3....",
+      ".....4AAT8BHHHHHHHH6666SFRUUUVQPOO1333777777777DD3..",
+      "...2AA88888DHHHHHHH66667EF111F1RWPOOOK11JI7777776DE.",
+      "..X555T88888DBBHHH6666666I333II3FYRQQOOOZ13777HBBEF.",
+      "..FSE2555888888DBH66666677777I7IE33FFRaQNOb17B7E3C..",
+      "...FFSEX5558888889B66777777777III66ISCF1RQNR3E3C....",
+      "......CSEE555T88889BB67777777I766BBBHIIIEVQN1C......",
+      "........C3SE255588888BB67777766BBBBB88BEc.aNV.......",
+      "..........CCSEX2558888D9B6776BBBBB887I3CF.aOd.......",
+      "............FFSSEX5588889BBBBBBBTTXE33....ROd.......",
+      "...........FFefFSSSE5588D99999T2E3cC......RPd.......",
+      "...........FcFFgeFSSSE25229822E3CC...F....RPd.......",
+      "...........CSccCeegfC33EX55XE3CF...FFC...dRaY.......",
+      "...........3EII3ccFfgeFC3EX3CF...FCCC3...ahiNV......",
+      "..........CIIIBB6S3CCfefF33FfeFFCCCCC3..dNhhOZ......",
+      "..........37IIDDBIISCCCFeffefCCCCSCCC3..dQPNUR......",
+      "..........3B66DDB7IIES3CCFFFCCCSCSCCCS...Vaaad......",
+      "..........FI6DD8D66IEESSCCCCCCCSCSCC3E...VQPW.......",
+      "....JjjjK..F3IDDD66IIESSCCCCCCCSCScSIS...MPOUY......",
+      "...KiikillKJgCSSBBH6IESSCCCCCCCSSIIIF...aNPOUZd.....",
+      "..KLmmnnkkllbKfFCSII77IIIEcCCSEoISFF....aNNNPUV.....",
+      "..KmRRmnnnnnijpJeeFCC33SSSIIII3S3F.....VQNNUNUY.....",
+      ".JLbqpmGnnnnnkklrKJYZaVFFFC3cCCF.......RNUNUNUUd....",
+      ".bqbilLmjnnnnnnkklZNPUQaRYsFF..........RNWNUNQUd....",
+      ".pbrlrrbjiinnnnnnqhhhONNUaVd...........RPWNUNWWd....",
+      ".pmLRRqbjlliknnnkQhhhhhOWLllmKd........VRQPUPaY.....",
+      ".pqbRbbbjlllliknpUNNNNhWLkniilpmmmK......VaWQd......",
+      ".pLbbrmblllllllpRaaaUPUZtnnnnkkkllljjm....ddV.......",
+      ".pLmbrmGrpprrlLRMOOaRUaLnnnnnnnnnnniiilb............",
+      ".dLrRRblpLpppLRhQaaQQYMlllkknnnnnnnnnkppK...........",
+      ".dbrLRpLmmLLLqaMaUUWQRqrlllikknnnnnnnmRRLd..........",
+      "..VqrrpmqqqqqROaQUUWQRqrrrrlllinnnnntRmqpd..........",
+      "...VbbbbVdddVVQMWUWMURbLprrrlllllkknbRqqpd..........",
+      "............YaYQPaMPRYbqqLLrrrrlllilbmqLb...........",
+      "...........VNQaYaQaYRQRbqqqLprrrrliGRqqLK...........",
+      "...........ZNNUQVdRWUPZddbqqqLprrrjbbqqmd...........",
+      "..........VOONNQ..ZPPNNV..VbLqqLLppRmqLb............",
+      "..........QNMONY..aNNNPY...ddbLLLLpbqqLJ............",
+      "..........QYdMMd...OPPPP......VbLLLbmpb.............",
+      "..........d..YZ....NQdYPd.......KKpqqK..............",
+      "..............V....Qd..V..........JJJ...............",
+      "....................................................",
+    ];
+
+function renderEducation(): string {
+  const runs = new Map<string, string[]>();
+  for (const [y, row] of EDUCATION_ROWS.entries()) {
+    for (let x = 0; x < row.length;) {
+      const pixel = row[x];
+      let end = x + 1;
+      while (end < row.length && row[end] === pixel) end++;
+      if (pixel !== ".") {
+        const color = EDUCATION_PALETTE[pixel];
+        const shapes = runs.get(color) ?? [];
+        const width = end - x;
+        shapes.push(`M${x} ${y}h${width}v1h-${width}Z`);
+        runs.set(color, shapes);
+      }
+      x = end;
+    }
+  }
+  const paths = [...runs].map(([color, shapes]) => path(shapes.join(""), color));
+  return '<g transform="scale(0.6153846153846154)">' + paths.join("") + '</g>';
+}
+
 // Original icons, drawn as small layered vector sprites on a 32x32 grid.
 const icons: Record<IconName, () => string> = {
   portrait: renderPortrait,
+  education: renderEducation,
   swords: () => {
     const blade = [
       path("M3 2H7L25 20L28 19L31 22L28 25L26 24L23 27L21 30L18 27L20 24L2 6V2Z", "#0A0618"),
@@ -375,7 +511,7 @@ function renderSection(section: Section): string {
     ${rect(16,11,5,1,"#F0B2FF")}${rect(579,11,5,1,"#F0B2FF")}
     ${rect(7,19,2,3,"#D27EF4")}${rect(591,19,2,3,"#D27EF4")}
     <g clip-path="url(#panel-clip)">
-      ${steppedMountain(5,35,.75)}${steppedMountain(Math.max(347, 107 + section.title.length * 17 - 1),25,1.03)}${steppedMountain(545,27,1)}
+      ${steppedMountain(5,35,.75)}${(section.icon === "education" ? steppedMountain(386, 30, .83) : steppedMountain(Math.max(347, 107 + section.title.length * 17 - 1),25,1.03))}${steppedMountain(545,27,1)}
       ${rect(5,43,591,1,"#33154B")}
     </g>
     <!-- diamond filigree -->

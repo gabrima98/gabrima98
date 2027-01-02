@@ -50,6 +50,7 @@ Target: v0.3.0
 - [x] Implement Player Profile
 - [x] Implement Skill Inventory
 - [x] Implement Career Journey
+- [x] Implement Education Journey
 - [ ] Implement Active Quests
 - [ ] Implement Completed Quests
 - [ ] Implement Achievements
