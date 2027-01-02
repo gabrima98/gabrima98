@@ -51,7 +51,7 @@ Target: v0.3.0
 - [x] Implement Skill Inventory
 - [x] Implement Career Journey
 - [x] Implement Education Journey
-- [ ] Implement Achievements
+- [x] Implement Achievements
 - [ ] Implement Connect With Me
 
 ---

@@ -259,3 +259,44 @@ architecture and continuous learning.
   </td>
 </tr>
 </table>
+
+<br>
+
+<img src="./assets/sections/achievements.svg" 
+     alt="Achievements" 
+     width="100%" />
+
+<table width="100%">
+  <tr>
+    <td width="80" height="120" align="center" valign="middle">
+      <img src="./assets/badges/pull-shark.svg" 
+           alt="Pull Shark" 
+           width="64" 
+           height="64" />
+    </td>
+    <td width="700" valign="middle">
+      <strong>Pull Shark</strong>
+      <br>
+      Successfully merged pull requests.
+      <br><br>
+      <img src="https://img.shields.io/badge/Status-Unlocked-166534?style=flat-square"
+           alt="Unlocked" />
+    </td>
+  </tr>
+  <tr>
+    <td width="80" height="120" align="center" valign="middle">
+      <img src="./assets/badges/yolo.svg"
+           alt="YOLO"
+           width="64"
+           height="64" />
+    </td>
+    <td width="700" valign="middle">
+      <strong>YOLO</strong>
+      <br>
+      Merged a pull request without a review.
+      <br><br>
+      <img src="https://img.shields.io/badge/Status-Unlocked-166534?style=flat-square"
+           alt="Unlocked" />
+    </td>
+  </tr>
+</table>
