@@ -52,7 +52,7 @@ Target: v0.3.0
 - [x] Implement Career Journey
 - [x] Implement Education Journey
 - [x] Implement Achievements
-- [ ] Implement Connect With Me
+- [x] Implement Connect With Me
 
 ---
 

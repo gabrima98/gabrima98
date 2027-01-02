@@ -300,3 +300,43 @@ architecture and continuous learning.
     </td>
   </tr>
 </table>
+
+<br>
+
+<img src="./assets/sections/connect-with-me.svg"
+     alt="Connect With Me"
+     width="100%" />
+
+<div align="center">
+
+  <img src="./assets/avatars/player-full-body.png"
+       alt="GABRIMA98 Player"
+       width="180" />
+
+  <h3>Let's Connect!</h3>
+
+  <p>
+    Always open to new connections, collaboration
+    and opportunities.
+  </p>
+
+  <a href="https://www.linkedin.com/in/SEU-USUARIO/">
+    <img src="https://img.shields.io/badge/LinkedIn-271A3D?style=for-the-badge&logo=linkedin&logoColor=white"
+         alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/gabrima98">
+    <img src="https://img.shields.io/badge/GitHub-271A3D?style=for-the-badge&logo=github&logoColor=white"
+         alt="GitHub" />
+  </a>
+  <a href="mailto:SEU-EMAIL">
+    <img src="https://img.shields.io/badge/Email-271A3D?style=for-the-badge&logo=gmail&logoColor=white"
+         alt="Email" />
+  </a>
+
+  <br><br>
+
+  <i>Building software. Leveling up. One commit at a time.</i>
+
+  <h3>◆ TO BE CONTINUED... ◆</h3>
+
+</div>
