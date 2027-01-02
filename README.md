@@ -49,3 +49,129 @@ software solutions.
 
 Passionate about technology, gaming, software
 architecture and continuous learning.
+
+
+<br>
+
+<img
+  src="./assets/sections/skill-inventory.svg"
+  alt="Skill Inventory"
+  width="100%"
+/>
+
+<table>
+  <!-- Frontend -->
+  <tr>
+    <td width="80" align="center">
+      <img src="./assets/icons/frontend.svg" width="64" alt="Frontend" />
+    </td>
+    <td>
+      <strong>Frontend Development</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/HTML5-271A3D?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS-271A3D?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+      <img src="https://img.shields.io/badge/JavaScript-271A3D?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-271A3D?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Angular-271A3D?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+      <img src="https://img.shields.io/badge/React-271A3D?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/Bootstrap-271A3D?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+      <img src="https://img.shields.io/badge/jQuery-271A3D?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
+    </td>
+  </tr>
+
+  <!-- Backend -->
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/backend.svg" width="64" alt="Backend" />
+    </td>
+    <td>
+      <strong>Backend Development</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/PHP-271A3D?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/Node.js-271A3D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    </td>
+  </tr>
+
+  <!-- Database -->
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/database.svg" width="64" alt="Database" />
+    </td>
+    <td>
+      <strong>Database Management</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/MySQL-271A3D?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Oracle_SQL-271A3D?style=flat-square" alt="Oracle SQL" />
+      <img src="https://img.shields.io/badge/PostgreSQL-271A3D?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-271A3D?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    </td>
+  </tr>
+
+  <!-- Cloud -->
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/cloud-services.svg" width="64" alt="Cloud" />
+    </td>
+    <td>
+      <strong>Cloud &amp; Services</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/AWS-271A3D?style=flat-square" alt="AWS" />
+      <img src="https://img.shields.io/badge/Amazon_S3-271A3D?style=flat-square" alt="Amazon S3" />
+      <img src="https://img.shields.io/badge/Cloudinary-271A3D?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+      <img src="https://img.shields.io/badge/SharePoint-271A3D?style=flat-square" alt="SharePoint" />
+      <img src="https://img.shields.io/badge/Microsoft_365-271A3D?style=flat-square" alt="Microsoft 365" />
+    </td>
+  </tr>
+
+  <!-- Integrations -->
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/integrations.svg" width="64" alt="Integrations" />
+    </td>
+    <td>
+      <strong>APIs &amp; Integrations</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/REST_APIs-271A3D?style=flat-square" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/WebSocket-271A3D?style=flat-square" alt="WebSocket" />
+      <img src="https://img.shields.io/badge/MCP-271A3D?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+      <img src="https://img.shields.io/badge/Microsoft_Graph-271A3D?style=flat-square" alt="Microsoft Graph" />
+      <img src="https://img.shields.io/badge/JWT-271A3D?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+    </td>
+  </tr>
+
+  <!-- Development Tools -->
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/dev-tools.svg" width="64" alt="Development Tools" />
+    </td>
+    <td>
+      <strong>Development Tools</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/Git-271A3D?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-271A3D?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Docker-271A3D?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Swagger-271A3D?style=flat-square&logo=swagger&logoColor=white" alt="Swagger" />
+      <img src="https://img.shields.io/badge/Postman-271A3D?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+      <img src="https://img.shields.io/badge/Oxlint-271A3D?style=flat-square" alt="Oxlint" />
+    </td>
+  </tr>
+
+
+  <!-- Currently Learning -->
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/currently-learning.svg" width="64" alt="Currently Learning" />
+    </td>
+    <td>
+      <strong>Currently Learning</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/Phaser-166534?style=flat-square" alt="Phaser" />
+      <img src="https://img.shields.io/badge/Next.js-166534?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Prisma-166534?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/React_Native-166534?style=flat-square&logo=react&logoColor=white" alt="React Native" />
+      <img src="https://img.shields.io/badge/MCP_%26_AI_Integrations-166534?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP and AI Integrations" />
+      <img src="https://img.shields.io/badge/Software_Architecture-166534?style=flat-square" alt="Software Architecture" />
+      <img src="https://img.shields.io/badge/CI%2FCD-166534?style=flat-square" alt="CI/CD" />
+    </td>
+  </tr>
+</table>
