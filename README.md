@@ -328,7 +328,7 @@ architecture and continuous learning.
     <img src="https://img.shields.io/badge/GitHub-271A3D?style=for-the-badge&logo=github&logoColor=white"
          alt="GitHub" />
   </a>
-  <a href="mailto:gabriel.martins08@hotmail.com.br">
+  <a href="mailto:">
     <img src="https://img.shields.io/badge/Email-271A3D?style=for-the-badge&logo=gmail&logoColor=white"
          alt="Email" />
   </a>
