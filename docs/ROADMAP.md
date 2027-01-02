@@ -46,14 +46,13 @@ Target: v0.2.0
 
 Target: v0.3.0
 
-- [ ] Implement Welcome Screen
-- [ ] Implement Player Profile
-- [ ] Implement Skill Inventory
-- [ ] Implement Career Journey
-- [ ] Implement Active Quests
-- [ ] Implement Completed Quests
-- [ ] Implement Achievements
-- [ ] Implement Connect With Me
+- [x] Implement Welcome Screen
+- [x] Implement Player Profile
+- [x] Implement Skill Inventory
+- [x] Implement Career Journey
+- [x] Implement Education Journey
+- [x] Implement Achievements
+- [x] Implement Connect With Me
 
 ---
 
@@ -94,3 +93,7 @@ Target: v1.0.0
 - Additional pixel art animations.
 - Personal portfolio website.
 - Define mascot
+- Implement Active Quests when personal projects
+  are ready for public disclosure.
+- Implement Completed Quests after publishing
+  completed projects.

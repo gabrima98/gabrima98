@@ -160,7 +160,7 @@ player avatar in coding mode.
 
 ### Section Headers
 
-- Eight standalone vector SVG headers.
+- Nine standalone vector SVG headers.
 - Intrinsic dimensions: 1200 × 104 px.
 - Transparent outer edges and dark RPG panels.
 - Stepped purple frames with neon accents.
@@ -189,7 +189,7 @@ Output directory: `assets/sections/`
 
 ### Decorative Icons
 
-- Nine standalone RPG SVG icons.
+- Ten standalone RPG SVG icons.
 - Intrinsic dimensions: 64 × 64 px.
 - Original 52 × 52 pixel sprite artwork
   converted to vector paths.
