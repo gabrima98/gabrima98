@@ -158,6 +158,22 @@ player avatar in coding mode.
 8. Activity Log
 9. Connect With Me
 
+### Section Headers
+
+- Eight standalone vector SVG headers.
+- Intrinsic dimensions: 1200 × 104 px.
+- Transparent outer edges and dark RPG panels.
+- Stepped purple frames with neon accents.
+- Original 7×7 bitmap lettering converted into
+  vector paths.
+- Custom pixel icons, mountain silhouettes
+  and diamond ornaments.
+- Generated locally without external fonts or assets.
+
+Generator: `scripts/generate-section-headers.ts`
+
+Output directory: `assets/sections/`
+
 ## 8. Asset Guidelines
 
 | Asset | Format | Recommended Size |
@@ -165,7 +181,7 @@ player avatar in coding mode.
 | Main banner | PNG | 1200 x 400 |
 | Player portrait | PNG | 256 x 256 |
 | Full body avatar | PNG | 256 x 512 |
-| Section headers | SVG / PNG | 1200 x 80 |
+| Section headers | SVG | 1200 x 104 |
 | Skill icons | SVG / PNG | 64 x 64 |
 | Achievement icons | SVG / PNG | 64 x 64 |
 | Animated assets | GIF / SVG | Variable |
