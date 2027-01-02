@@ -1,27 +1,16 @@
 
-# GABRIMA98
+<div align="center">
+  <img
+    src="./assets/banners/main-banner.png"
+    alt="GABRIMA98 Developer Journey"
+    width="100%"
+  />
 
-> Building software. Leveling up. One commit at a time.
+  <h1>GABRIMA98</h1>
 
-## 🎮 Player Profile
+  <h3>Full Stack Developer</h3>
 
-Hi, I'm Gabriel Martins!
-
-Full Stack Developer from Brazil, passionate about
-software engineering, technology and games.
-
-## ⚔️ Skill Inventory
-
-- Frontend: JavaScript, TypeScript, Angular, React
-- Backend: PHP, Node.js, REST APIs
-- Database: MySQL, Oracle SQL
-- Tools: Git, GitHub
-
-## 📜 Quest Log
-
-Currently building my personal developer portfolio
-and exploring new technologies.
-
----
-
-**Developer Journey — Loading...**
+  <p>
+    <i>Building software. Leveling up. One commit at a time.</i>
+  </p>
+</div>
