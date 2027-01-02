@@ -37,7 +37,7 @@ Target: v0.2.0
 - [x] Create coding mode avatar
 - [x] Create main banner
 - [x] Create section headers
-- [ ] Create decorative icons
+- [x] Create decorative icons
 - [ ] Define mascot
 - [ ] Optimize visual assets
 

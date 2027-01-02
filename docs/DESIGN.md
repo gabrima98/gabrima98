@@ -185,6 +185,22 @@ Output directory: `assets/sections/`
 | Skill icons | SVG / PNG | 64 x 64 |
 | Achievement icons | SVG / PNG | 64 x 64 |
 | Animated assets | GIF / SVG | Variable |
+| Decorative icons | SVG | 64 x 64 |
+
+### Decorative Icons
+
+- Nine standalone RPG SVG icons.
+- Intrinsic dimensions: 64 × 64 px.
+- Original 52 × 52 pixel sprite artwork
+  converted to vector paths.
+- Shared stepped purple frame.
+- Purple, gold and green color palette.
+- Transparent exterior and dark interior panel.
+- No visible text labels or external assets.
+
+Generator: `scripts/generate-icons.ts`
+
+Output directory: `assets/icons/`
 
 ### Naming Convention
 
