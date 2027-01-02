@@ -175,3 +175,69 @@ architecture and continuous learning.
     </td>
   </tr>
 </table>
+
+
+<br>
+
+<img
+  src="./assets/sections/career-journey.svg"
+  alt="Career Journey"
+  width="100%"
+/>
+
+<table>
+  <tr>
+    <td width="80" align="center">
+      <img src="./assets/icons/experience.svg" width="64" alt="Experience" />
+    </td>
+    <td>
+      <strong>IT Support</strong>
+      <br>
+      <sub>Dec 2018 — Jun 2019</sub>
+      <br><br>
+      <strong>The Beginning</strong>
+      <br>
+      First professional experience in technology
+      and technical support.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/experience.svg" width="64" alt="Experience" />
+    </td>
+    <td>
+      <strong>IT Support</strong>
+      <br>
+      <sub>Jun 2019 — Aug 2021</sub>
+      <br><br>
+      <strong>Building the Foundation</strong>
+      <br>
+      Expanding technical knowledge through
+      corporate IT environments.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/icons/currently-learning.svg" width="64" alt="Career progression" />
+    </td>
+    <td>
+      <strong>Junior Web Developer</strong>
+      <br>
+      <sub>Aug 2021 — Present</sub>
+      <br><br>
+      <strong>Developer Journey</strong>
+      <br>
+      Full stack development, web applications,
+      cloud services and enterprise integrations.
+      <br><br>
+      <img src="https://img.shields.io/badge/Status-Current-166534?style=flat-square" alt="Current position" />
+    </td>
+  </tr>
+</table>
+
+### Education
+
+🎓 **Systems Analysis and Development**
+
+UniCesumar · Graduated
+
