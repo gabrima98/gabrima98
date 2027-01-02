@@ -56,31 +56,95 @@ The avatar represents Gabriel Martins.
 
 ### Visual Characteristics
 
-- Long, wavy brown hair.
-- Dark sunglasses.
+- Short-to-medium wavy dark brown hair.
+- Shorter sides and textured, voluminous top.
+- Beard and mustache.
+- Dark sunglasses with purple reflections.
 - Black hoodie.
-- Retro RPG character proportions.
+- Purple neon rim lighting.
+- Confident and relaxed expression.
 - Consistent 16-bit pixel art style.
+
+### Official Reference
+
+`assets/avatars/player-avatar.png`
+
+All future character assets must preserve the
+appearance, proportions and visual identity
+of the approved player avatar.
+
+
+### Outfit & Fashion
+
+The character's outfit is inspired by trap music
+and contemporary streetwear fashion.
+
+- Oversized black hoodie.
+- Light lavender-gray baggy cargo pants.
+- Japanese-inspired oni and dragon graphics.
+- Purple decorative accents.
+- Black, white and purple high-top sneakers.
+- Relaxed and confident posture.
+
+### Full Body Reference
+
+`assets/avatars/player-full-body.png`
+
+
+### Coding Mode
+
+- Preserve the official player appearance.
+- Plain oversized black hoodie without graphics.
+- Black and purple gaming headset without logos.
+- Black and purple gaming chair without logos.
+- Purple RGB mechanical keyboard.
+- Three-quarter side perspective.
+- Consistent 16-bit pixel art style.
+- Transparent background.
+
+### Coding Mode Reference
+
+`assets/avatars/player-coding.png`
 
 ### Required Variations
 
-- Portrait.
-- Full body.
-- Coding mode.
+### Required Variations
+
+- [x] Portrait.
+- [x] Full body.
+- [x] Coding mode.
+
 
 ## 6. Main Banner
 
-A cozy developer workspace featuring:
+A cozy developer workspace featuring the official
+player avatar in coding mode.
 
-- Personalized player avatar.
-- Multiple computer monitors.
-- Nighttime environment.
+### Visual Characteristics
+
+- Panoramic 3:1 composition.
+- Consistent 16-bit pixel art style.
 - Purple and blue ambient lighting.
-- Retro gaming references.
-- Rainy city background.
-- Pixel art decorative elements.
+- Rainy nighttime city skyline.
+- Three-monitor development workstation.
+- Code editor, terminal and dashboard interfaces.
+- Purple RGB mechanical keyboard and mouse.
+- Black and purple gaming chair without logos.
+- Black and purple headset without logos.
+- Books, plants and ambient decorative lighting.
+- Natural character positioning facing the monitors.
 
-Mascot and anime references will be defined separately.
+### Design Restrictions
+
+- No text overlays.
+- No brand logos.
+- No coffee mugs.
+- No mascots until separately approved.
+- Preserve the official character identity.
+
+### Official Reference
+
+`assets/banners/main-banner.png`
 
 ## 7. Profile Sections
 
@@ -94,17 +158,49 @@ Mascot and anime references will be defined separately.
 8. Activity Log
 9. Connect With Me
 
+### Section Headers
+
+- Eight standalone vector SVG headers.
+- Intrinsic dimensions: 1200 × 104 px.
+- Transparent outer edges and dark RPG panels.
+- Stepped purple frames with neon accents.
+- Original 7×7 bitmap lettering converted into
+  vector paths.
+- Custom pixel icons, mountain silhouettes
+  and diamond ornaments.
+- Generated locally without external fonts or assets.
+
+Generator: `scripts/generate-section-headers.ts`
+
+Output directory: `assets/sections/`
+
 ## 8. Asset Guidelines
 
-| Asset | Format | Recommended Size |
+| Asset | Format | Size |
 | --- | --- | --- |
 | Main banner | PNG | 1200 x 400 |
-| Player portrait | PNG | 256 x 256 |
-| Full body avatar | PNG | 256 x 512 |
-| Section headers | SVG / PNG | 1200 x 80 |
-| Skill icons | SVG / PNG | 64 x 64 |
+| Player portrait | PNG | 512 x 512 |
+| Full body avatar | PNG | 512 x 768 |
+| Coding avatar | PNG | 768 x 576 |
+| Section headers | SVG | 1200 x 104 |
+| Decorative icons | SVG | 64 x 64 |
 | Achievement icons | SVG / PNG | 64 x 64 |
 | Animated assets | GIF / SVG | Variable |
+
+### Decorative Icons
+
+- Nine standalone RPG SVG icons.
+- Intrinsic dimensions: 64 × 64 px.
+- Original 52 × 52 pixel sprite artwork
+  converted to vector paths.
+- Shared stepped purple frame.
+- Purple, gold and green color palette.
+- Transparent exterior and dark interior panel.
+- No visible text labels or external assets.
+
+Generator: `scripts/generate-icons.ts`
+
+Output directory: `assets/icons/`
 
 ### Naming Convention
 
@@ -142,8 +238,8 @@ or through GitHub Actions.
 - [x] Theme defined
 - [x] Color palette defined
 - [x] Visual concept approved
-- [ ] Official avatar created
-- [ ] Main banner created
+- [x] Official avatar created
+- [x] Main banner created
 - [ ] Section assets created
 - [ ] Mascot defined
 - [ ] Final visual validation

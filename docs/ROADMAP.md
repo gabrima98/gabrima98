@@ -22,8 +22,9 @@ Target: v0.1.0
 - [x] Push feature branch
 - [x] Document design system
 - [x] Document project roadmap
-- [ ] Open Pull Request
-- [ ] Merge into main
+- [x] Open Pull Request
+- [x] Merge into main
+
 
 ---
 
@@ -31,14 +32,13 @@ Target: v0.1.0
 
 Target: v0.2.0
 
-- [ ] Create official player portrait
-- [ ] Create full body avatar
-- [ ] Create coding mode avatar
-- [ ] Create main banner
-- [ ] Create section headers
-- [ ] Create decorative icons
-- [ ] Define mascot
-- [ ] Optimize visual assets
+- [x] Create official player portrait
+- [x] Create full body avatar
+- [x] Create coding mode avatar
+- [x] Create main banner
+- [x] Create section headers
+- [x] Create decorative icons
+- [x] Optimize visual assets
 
 ---
 
@@ -93,3 +93,4 @@ Target: v1.0.0
 - Custom GitHub API integrations.
 - Additional pixel art animations.
 - Personal portfolio website.
+- Define mascot
