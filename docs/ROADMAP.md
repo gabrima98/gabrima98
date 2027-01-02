@@ -38,8 +38,7 @@ Target: v0.2.0
 - [x] Create main banner
 - [x] Create section headers
 - [x] Create decorative icons
-- [ ] Define mascot
-- [ ] Optimize visual assets
+- [x] Optimize visual assets
 
 ---
 
@@ -94,3 +93,4 @@ Target: v1.0.0
 - Custom GitHub API integrations.
 - Additional pixel art animations.
 - Personal portfolio website.
+- Define mascot

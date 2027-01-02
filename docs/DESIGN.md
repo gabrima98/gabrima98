@@ -176,16 +176,16 @@ Output directory: `assets/sections/`
 
 ## 8. Asset Guidelines
 
-| Asset | Format | Recommended Size |
+| Asset | Format | Size |
 | --- | --- | --- |
 | Main banner | PNG | 1200 x 400 |
-| Player portrait | PNG | 256 x 256 |
-| Full body avatar | PNG | 256 x 512 |
+| Player portrait | PNG | 512 x 512 |
+| Full body avatar | PNG | 512 x 768 |
+| Coding avatar | PNG | 768 x 576 |
 | Section headers | SVG | 1200 x 104 |
-| Skill icons | SVG / PNG | 64 x 64 |
+| Decorative icons | SVG | 64 x 64 |
 | Achievement icons | SVG / PNG | 64 x 64 |
 | Animated assets | GIF / SVG | Variable |
-| Decorative icons | SVG | 64 x 64 |
 
 ### Decorative Icons
 
