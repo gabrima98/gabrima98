@@ -35,7 +35,7 @@ Target: v0.2.0
 - [x] Create official player portrait
 - [x] Create full body avatar
 - [x] Create coding mode avatar
-- [ ] Create main banner
+- [x] Create main banner
 - [ ] Create section headers
 - [ ] Create decorative icons
 - [ ] Define mascot

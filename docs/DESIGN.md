@@ -114,19 +114,37 @@ and contemporary streetwear fashion.
 - [x] Full body.
 - [x] Coding mode.
 
+
 ## 6. Main Banner
 
-A cozy developer workspace featuring:
+A cozy developer workspace featuring the official
+player avatar in coding mode.
 
-- Personalized player avatar.
-- Multiple computer monitors.
-- Nighttime environment.
+### Visual Characteristics
+
+- Panoramic 3:1 composition.
+- Consistent 16-bit pixel art style.
 - Purple and blue ambient lighting.
-- Retro gaming references.
-- Rainy city background.
-- Pixel art decorative elements.
+- Rainy nighttime city skyline.
+- Three-monitor development workstation.
+- Code editor, terminal and dashboard interfaces.
+- Purple RGB mechanical keyboard and mouse.
+- Black and purple gaming chair without logos.
+- Black and purple headset without logos.
+- Books, plants and ambient decorative lighting.
+- Natural character positioning facing the monitors.
 
-Mascot and anime references will be defined separately.
+### Design Restrictions
+
+- No text overlays.
+- No brand logos.
+- No coffee mugs.
+- No mascots until separately approved.
+- Preserve the official character identity.
+
+### Official Reference
+
+`assets/banners/main-banner.png`
 
 ## 7. Profile Sections
 
@@ -189,7 +207,7 @@ or through GitHub Actions.
 - [x] Color palette defined
 - [x] Visual concept approved
 - [x] Official avatar created
-- [ ] Main banner created
+- [x] Main banner created
 - [ ] Section assets created
 - [ ] Mascot defined
 - [ ] Final visual validation
