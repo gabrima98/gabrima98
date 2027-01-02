@@ -235,9 +235,17 @@ architecture and continuous learning.
   </tr>
 </table>
 
-### Education
-
-🎓 **Systems Analysis and Development**
-
-UniCesumar · Graduated
-
+<table>
+  <tr>
+    <td width="80" align="center">
+      <img src="./assets/icons/education.svg" width="64" alt="Education" />
+    </td>
+    <td>
+      <strong>Systems Analysis and Development</strong>
+      <br>
+      <sub>UniCesumar</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Status-Graduated-166534?style=flat-square" alt="Graduated" />
+    </td>
+  </tr>
+</table>
