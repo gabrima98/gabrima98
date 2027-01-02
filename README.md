@@ -26,14 +26,14 @@
 
 <table>
   <tr>
-    <td width="180" align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img
         src="./assets/avatars/player-avatar.png"
         alt="Gabriel Martins pixel art avatar"
         width="160"
       />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <h2>Gabriel Martins</h2>
       <p><strong>Class:</strong> Full Stack Developer</p>
       <p><strong>Location:</strong> Paraná, Brazil</p>
@@ -62,10 +62,10 @@ architecture and continuous learning.
 <table>
   <!-- Frontend -->
   <tr>
-    <td width="80" align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/frontend.svg" width="64" alt="Frontend" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Frontend Development</strong>
       <br><br>
       <img src="https://img.shields.io/badge/HTML5-271A3D?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
@@ -81,10 +81,10 @@ architecture and continuous learning.
 
   <!-- Backend -->
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/backend.svg" width="64" alt="Backend" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Backend Development</strong>
       <br><br>
       <img src="https://img.shields.io/badge/PHP-271A3D?style=flat-square&logo=php&logoColor=white" alt="PHP" />
@@ -94,10 +94,10 @@ architecture and continuous learning.
 
   <!-- Database -->
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/database.svg" width="64" alt="Database" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Database Management</strong>
       <br><br>
       <img src="https://img.shields.io/badge/MySQL-271A3D?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
@@ -109,10 +109,10 @@ architecture and continuous learning.
 
   <!-- Cloud -->
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/cloud-services.svg" width="64" alt="Cloud" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Cloud &amp; Services</strong>
       <br><br>
       <img src="https://img.shields.io/badge/AWS-271A3D?style=flat-square" alt="AWS" />
@@ -125,10 +125,10 @@ architecture and continuous learning.
 
   <!-- Integrations -->
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/integrations.svg" width="64" alt="Integrations" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>APIs &amp; Integrations</strong>
       <br><br>
       <img src="https://img.shields.io/badge/REST_APIs-271A3D?style=flat-square" alt="REST APIs" />
@@ -141,10 +141,10 @@ architecture and continuous learning.
 
   <!-- Development Tools -->
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/dev-tools.svg" width="64" alt="Development Tools" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Development Tools</strong>
       <br><br>
       <img src="https://img.shields.io/badge/Git-271A3D?style=flat-square&logo=git&logoColor=white" alt="Git" />
@@ -156,13 +156,12 @@ architecture and continuous learning.
     </td>
   </tr>
 
-
   <!-- Currently Learning -->
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/currently-learning.svg" width="64" alt="Currently Learning" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Currently Learning</strong>
       <br><br>
       <img src="https://img.shields.io/badge/Phaser-166534?style=flat-square" alt="Phaser" />
@@ -187,10 +186,10 @@ architecture and continuous learning.
 
 <table>
   <tr>
-    <td width="80" align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/experience.svg" width="64" alt="Experience" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>IT Support</strong>
       <br>
       <sub>Dec 2018 — Jun 2019</sub>
@@ -202,10 +201,10 @@ architecture and continuous learning.
     </td>
   </tr>
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/experience.svg" width="64" alt="Experience" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>IT Support</strong>
       <br>
       <sub>Jun 2019 — Aug 2021</sub>
@@ -217,10 +216,10 @@ architecture and continuous learning.
     </td>
   </tr>
   <tr>
-    <td align="center">
+    <td width="80" height="120" align="center" valign="middle">
       <img src="./assets/icons/currently-learning.svg" width="64" alt="Career progression" />
     </td>
-    <td>
+    <td width="700" valign="middle">
       <strong>Junior Web Developer</strong>
       <br>
       <sub>Aug 2021 — Present</sub>
@@ -235,7 +234,6 @@ architecture and continuous learning.
   </tr>
 </table>
 
-
 <br>
 
 <img
@@ -245,26 +243,19 @@ architecture and continuous learning.
 />
 
 <table>
-  <tr>
-    <td width="80" align="center">
-      <img
-        src="./assets/icons/education.svg"
-        alt="Education"
-        width="64"
-      />
-    </td>
-    <td>
-      <sub>UNDERGRADUATE DEGREE</sub>
-      <br>
-      <strong>Systems Analysis and Development</strong>
-      <br>
-      UniCesumar
-      <br><br>
-      <img
-        src="https://img.shields.io/badge/Status-Graduated-166534?style=flat-square"
-        alt="Graduated"
-      />
-    </td>
-  </tr>
+<tr>
+  <td width="80" height="120" align="center" valign="middle">
+    <img
+      src="./assets/icons/education.svg"
+      width="64"
+      height="64"
+      alt="Education"
+    />
+  </td>
+  <td width="700" valign="middle">
+    <strong>Systems Analysis and Development</strong>
+    <br>
+    UniCesumar
+  </td>
+</tr>
 </table>
-
